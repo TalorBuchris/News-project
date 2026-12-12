@@ -1,8 +1,9 @@
 .card{
-    width: 20%;
-    height: 50vh;
+    /* width: 20%; */
+    /* height: 50vh; */
     border: 1px solid #282828;
     margin: 15px;
+    height: 100%;
 }
 .text{
     padding: 10px;

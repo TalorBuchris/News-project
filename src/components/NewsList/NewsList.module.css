@@ -1,7 +1,15 @@
 .newsList {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
+  width: 90vw;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-auto-rows: 50vh;
+  gap: 24px;
+}
+
+.newsList > :first-child {
+  grid-column: span 2;
+  grid-row: span 2;
 }
 
 .loading {
