@@ -1,1 +1,131 @@
+.create {
+  width: 90%;
+  max-width: 840px;
+  margin: 35px auto 60px;
+  color: #171717;
+}
+
+/* Main title */
+.create h2 {
+  font-size: 32px;
+  font-weight: 800;
+  border-left: 9px solid #e21b0c;
+  padding-left: 16px;
+  margin-bottom: 23px;
+}
+
+/* Form container */
+.form {
+  background-color: white;
+  border-top: 5px solid #171717;
+  padding: 32px 38px 36px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Labels */
+.form label {
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin-top: 5px;
+}
+
+/* Input fields */
+.form input[type="text"],
+.form textarea {
+  width: 100%;
+  box-sizing: border-box;
+  border: 2px solid #d0d0d0;
+  padding: 12px 14px;
+  font-size: 17px;
+  font-family: inherit;
+  outline: none;
+}
+
+.form input[type="text"] {
+  height: 49px;
+}
+
+.form textarea {
+  resize: vertical;
+  min-height: 70px;
+}
+
+.form textarea:last-of-type {
+  min-height: 150px;
+}
+
+/* Focus effect */
+.form input:focus,
+.form textarea:focus {
+  border-color: #999;
+}
+
+/* Image input */
+.form input[type="file"] {
+  font-size: 16px;
+  margin-bottom: 16px;
+}
+
+.form input[type="file"]::file-selector-button {
+  background-color: #111;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-right: 12px;
+}
+
+/* Publish button */
+.form button {
+  width: 180px;
+  height: 56px;
+  background-color: #e21b0c;
+  color: white;
+  border: none;
+  font-size: 19px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.form button:hover {
+  background-color: #b91509;
+}
+
+/* Success message */
+.success {
+  color: green;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 /* Styles of CreateStory - design it here */
+/* .create {
+  border: 1px solid #c9c8c8;
+  width: 65vw;
+  height: 100vh;
+  margin: 0 auto;
+  box-shadow: 0px 5px 10px 0px rgb(255, 0, 0);
+} */

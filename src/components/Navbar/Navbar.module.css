@@ -14,8 +14,9 @@
     display: flex;
 }
 .navbar button{
-    /* background-color: none; */
+    background-color: #00000000;
     border: none;
+    color: white;
 }
 
 .date {
