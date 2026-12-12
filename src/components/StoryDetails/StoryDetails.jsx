@@ -24,13 +24,11 @@ export default function StoryDetails({ story, onBack }) {
         <span> · {publishedDate}</span>
       </div>
 
-      {/* {story.urlToImage && ( */}
       <img
         className={styles.image}
         src={story.urlToImage || img}
         alt={story.title}
       />
-      {/* )} */}
 
       <p className={styles.description}>{story.description}</p>
 

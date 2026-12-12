@@ -5,7 +5,6 @@
   color: #171717;
 }
 
-/* Main title */
 .create h2 {
   font-size: 32px;
   font-weight: 800;
@@ -14,7 +13,6 @@
   margin-bottom: 23px;
 }
 
-/* Form container */
 .form {
   background-color: white;
   border-top: 5px solid #171717;
@@ -26,7 +24,6 @@
   gap: 12px;
 }
 
-/* Labels */
 .form label {
   font-size: 15px;
   font-weight: 800;
@@ -34,7 +31,6 @@
   margin-top: 5px;
 }
 
-/* Input fields */
 .form input[type="text"],
 .form textarea {
   width: 100%;
@@ -59,13 +55,11 @@
   min-height: 150px;
 }
 
-/* Focus effect */
 .form input:focus,
 .form textarea:focus {
   border-color: #999;
 }
 
-/* Image input */
 .form input[type="file"] {
   font-size: 16px;
   margin-bottom: 16px;
@@ -81,7 +75,6 @@
   margin-right: 12px;
 }
 
-/* Publish button */
 .form button {
   width: 180px;
   height: 56px;
@@ -99,7 +92,6 @@
   background-color: #b91509;
 }
 
-/* Success message */
 .success {
   color: green;
   font-weight: bold;
