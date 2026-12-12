@@ -19,6 +19,7 @@ export default function CreateStory() {
     const file = imageRef.current.files[0];
 
     const story = {
+      id: crypto.randomUUID(),
       author: authorRef.current.value,
       title: titleRef.current.value,
       description: descriptionRef.current.value,
@@ -74,41 +75,17 @@ export default function CreateStory() {
         />
 
         <label htmlFor="image">IMAGE</label>
-        <input
-          ref={imageRef}
-          type="file"
-          id="image"
-          accept="image/*"
-        />
+        <input ref={imageRef} type="file" id="image" accept="image/*" />
 
         <button type="submit">PUBLISH</button>
 
         {success && (
-          <p className={styles.success}>
-            Story created successfully!
-          </p>
+          <p className={styles.success}>Story created successfully!</p>
         )}
       </form>
     </div>
   );
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 /* eslint-disable no-unused-vars -- delete this line when you start writing the code */
 // // Step 7: CreateStory - a form to add a story by hand.

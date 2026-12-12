@@ -1,4 +1,5 @@
 import styles from "./StoryDetails.module.css";
+import img from "../../assets/default-news.svg";
 
 export default function StoryDetails({ story, onBack }) {
   console.log(story);
@@ -23,7 +24,13 @@ export default function StoryDetails({ story, onBack }) {
         <span> · {publishedDate}</span>
       </div>
 
-      <img className={styles.image} src={story.urlToImage} alt={story.title} />
+      {/* {story.urlToImage && ( */}
+      <img
+        className={styles.image}
+        src={story.urlToImage || img}
+        alt={story.title}
+      />
+      {/* )} */}
 
       <p className={styles.description}>{story.description}</p>
 

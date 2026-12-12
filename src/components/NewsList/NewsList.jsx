@@ -29,7 +29,7 @@ export default function NewsList({ onSelectStory }) {
         {stories.map((oneStory) => {
           return (
             <NewsStory
-              key={oneStory.url}
+              key={oneStory.url || oneStory.id}
               author={oneStory.author}
               title={oneStory.title}
               urlToImage={oneStory.urlToImage}
