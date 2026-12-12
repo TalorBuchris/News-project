@@ -11,7 +11,8 @@ import CreateStory from "./components/CreateStory/CreateStory";
 import StoryDetails from "./components/StoryDetails/StoryDetails";
 
 export default function App() {
-    const [screen, setScreen] = useState("home");
+  const [screen, setScreen] = useState("home");
+  const [selectedStory, setSelectedStory] = useState(null);
   // TODO: useState for the current screen ("home" / "details" / "create")
   // TODO: useState for the selected story
   // TODO: always show <Navbar onNavigate={...} />
@@ -19,13 +20,16 @@ export default function App() {
   //   "home"    -> <NewsList onSelectStory={...} />   (clicking a card: save the story + go to "details")
   //   "details" -> <StoryDetails story={selectedStory} />
   //   "create"  -> <CreateStory />
+  function handleSelectStory(story) {
+    setSelectedStory(story);
+    setScreen("details");
+  }
 
   return (
     <div className={styles}>
       <Navbar onNavigate={setScreen} />
-
-      {screen === "home" && <NewsList />}
-      {screen === "details" && <StoryDetails />}
+      {screen === "home" && <NewsList onSelectStory={handleSelectStory} />}
+      {screen === "details" && <StoryDetails story={selectedStory} />}
       {screen === "create" && <CreateStory />}
     </div>
   );

@@ -1,14 +1,42 @@
-/* eslint-disable no-unused-vars -- delete this line when you start writing the code */
-// Step 6: StoryDetails - the page of one story.
-import { useState } from "react";
 import styles from "./StoryDetails.module.css";
 
-/**
- * @param {object} props
- * @param {{ title: string, author: string, description: string, content: string, urlToImage: string|null }} props.story
- */
-export default function StoryDetails({ story }) {
+export default function StoryDetails({ story, onBack }) {
+  console.log(story);
+  const publishedDate = new Date(story.publishedAt).toLocaleString("en-US", {
+    month: "long",
+    day: "numeric",
+    year: "numeric",
+    hour: "numeric",
+    minute: "2-digit",
+  });
 
-  // TODO: show the image (or the default image), the description and the content (the title is welcome too)
-  return null;
+  return (
+    <div className={styles.details}>
+      <button className={styles.backButton} onClick={onBack}>
+        ← ALL STORIES
+      </button>
+
+      <h1>{story.title}</h1>
+
+      <div className={styles.meta}>
+        <span>By {story.author || "Unknown author"}</span>
+        <span> · {publishedDate}</span>
+      </div>
+
+      <img className={styles.image} src={story.urlToImage} alt={story.title} />
+
+      <p className={styles.description}>{story.description}</p>
+
+      <p className={styles.content}>{story.content}</p>
+
+      <a
+        className={styles.readMore}
+        href={story.url}
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        READ FULL STORY →
+      </a>
+    </div>
+  );
 }

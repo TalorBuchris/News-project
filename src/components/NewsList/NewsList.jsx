@@ -14,30 +14,26 @@ export default function NewsList({ onSelectStory }) {
   // TODO: const { stories, loading } = useContext(NewsContext)
   // TODO: while loading -> show "Loading..."
   // TODO: otherwise map over stories -> <NewsStory key={...} ... onClick={() => onSelectStory(story)} />
-  const { stories, loading, addStory } = useContext(NewsContext);
-
-  // function click1() {}
+  const { stories, loading } = useContext(NewsContext);
 
   if (loading)
     return (
-      <>
-        <p>Loading...</p>
-      </>
+      <div className={styles.loading}>
+        <div className={styles.spinner}></div>
+        <p>Loading latest stories...</p>
+      </div>
     );
   else
     return (
       <div className={styles.newsList}>
         {stories.map((oneStory) => {
-          console.log("story ");
-          console.log(oneStory);
-
           return (
             <NewsStory
               key={oneStory.url}
               author={oneStory.author}
               title={oneStory.title}
               urlToImage={oneStory.urlToImage}
-              onClick={() => onNavigate("details")}
+              onClick={() => onSelectStory(oneStory)}
             />
           );
         })}
