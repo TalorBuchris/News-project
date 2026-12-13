@@ -1,8 +1,7 @@
 import styles from "./StoryDetails.module.css";
 import img from "../../assets/default-news.svg";
 
-export default function StoryDetails({ story, onBack }) {
-  console.log(story);
+export default function StoryDetails({ story, onNavigate }) {
   const publishedDate = new Date(story.publishedAt).toLocaleString("en-US", {
     month: "long",
     day: "numeric",
@@ -13,7 +12,7 @@ export default function StoryDetails({ story, onBack }) {
 
   return (
     <div className={styles.details}>
-      <button className={styles.backButton} onClick={onBack}>
+      <button className={styles.backButton}  onClick={() => onNavigate("home")}>
         ← ALL STORIES
       </button>
 

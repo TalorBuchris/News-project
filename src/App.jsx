@@ -17,7 +17,7 @@ export default function App() {
     <div className={styles}>
       <Navbar onNavigate={setScreen} />
       {screen === "home" && <NewsList onSelectStory={handleSelectStory} />}
-      {screen === "details" && <StoryDetails story={selectedStory} />}
+      {screen === "details" && <StoryDetails story={selectedStory} onNavigate={setScreen} />}
       {screen === "create" && <CreateStory />}
     </div>
   );
