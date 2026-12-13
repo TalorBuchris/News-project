@@ -26,7 +26,9 @@ export default function StoryDetails({ story, onBack }) {
 
       <img
         className={styles.image}
-        src={story.urlToImage || img}
+        // ...הזה אצלי במחשב API שורה 8 אמורה להיות במקום שורה 9 אבל העדפתי שלא יהיו לי תמונות מה
+        // src={story.urlToImage || img}
+        src={img}
         alt={story.title}
       />
 
